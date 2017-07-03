@@ -7,5 +7,6 @@ Welcome to the moex wiki!
   - [ ] list sections
   - [ ] list symbols
   - [ ] change encryption flag
-2. node plugin & js sample.
-3. moex-gui based on electron.
+2. moex-gui, based on Qt
+  - all feature that MachOView includes.
+3. node plugin & js sample , and moex-future based on electron.
